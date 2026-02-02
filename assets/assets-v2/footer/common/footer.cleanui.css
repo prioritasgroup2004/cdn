@@ -1,0 +1,165 @@
+/* FOOTER */
+.cat__footer {
+    /* margin-bottom: -1.36rem; */
+    /* background: url(/assets/images/page-bg-bottom.png)no-repeat center/cover; */
+    background: #ffffff;
+    -webkit-border-radius: 10px;
+            border-radius: 10px;
+    /* padding: 1.57rem 1.42rem 2.14rem; */
+    padding: 0.9rem 0rem 1.14rem;
+}
+
+.cat__footer__bottom {
+    /* margin-top: 1.42rem; */
+    padding-top: 1.14rem;
+    border-top: 1px solid #d2d9e5;
+}
+
+.cat__footer__company {
+    padding-left: 3.57rem;
+    position: relative;
+    display: inline-block;
+    float: right;
+}
+
+@media (max-width: 767px) {
+    .cat__footer__company {
+        float: none;
+        margin-top: 2.14rem;
+    }
+}
+
+.cat__footer__company-logo {
+    position: absolute;
+    /* top: 0.35rem; */
+    top: auto;
+    left: 0;
+    /* width: 2.14rem; */
+    width: 40px
+}
+
+.cat__config--superclean .cat__footer {
+    margin-bottom: 0;
+}
+
+.cat__footer__right {
+    float: right;
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -webkit-align-items: center;
+    -ms-flex-align: center;
+    align-items: center;
+    height: 100%;
+}
+
+/* Penyesuaian untuk teks "Brand Business :" */
+.brand-text {
+    text-align: justify;
+    font-size: 1rem;
+    margin-bottom: 10px;
+    margin-left: 50px; /* Geser teks ke kanan */
+}
+
+/* Penyesuaian untuk layar sedang dan kecil */
+@media (max-width: 992px) {
+    .brand-text {
+        margin-left: 50px; /* Geser sedikit lebih ke kiri pada layar sedang */
+        font-size: 0.9rem; /* Sesuaikan ukuran font */
+    }
+}
+
+@media (max-width: 768px) {
+    .brand-text {
+        margin-left: 50px; /* Lebih kecil lagi pada layar kecil */
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .brand-text {
+        margin-left: 50px; /* Geser lebih ke kiri pada layar sangat kecil */
+        font-size: 0.8rem; /* Ukuran font lebih kecil */
+    }
+}
+
+/* Penyesuaian hak cipta dan informasi lainnya */
+.cat__footer__company {
+    position: relative;
+    left: -60px;
+    text-align: left;
+}
+
+/* Ukuran logo responsif untuk layar besar */
+.cat__footer__company-logo {
+    max-width: 20%;
+    height: auto;
+}
+
+/* Penyesuaian untuk layar sedang */
+@media (max-width: 992px) {
+    .cat__footer__company {
+        left: -30px; /* Kurangi geseran untuk layar sedang */
+        text-align: center; /* Pusatkan teks pada layar sedang */
+    }
+    
+    .cat__footer__company-logo {
+        max-width: 15%; /* Ukuran logo lebih kecil untuk layar sedang */
+    }
+}
+
+/* Penyesuaian untuk layar kecil */
+@media (max-width: 768px) {
+    .cat__footer__company {
+        left: 0; /* Hilangkan geseran pada layar kecil */
+        text-align: center; /* Pusatkan teks sepenuhnya pada layar kecil */
+    }
+    
+    .cat__footer__company-logo {
+        max-width: 12%; /* Ukuran logo lebih kecil untuk layar kecil */
+    }
+}
+
+/* Penyesuaian untuk layar sangat kecil */
+@media (max-width: 576px) {
+    .cat__footer__company-logo {
+        max-width: 10%; /* Ukuran logo paling kecil untuk layar sangat kecil */
+    }
+    
+    .cat__footer__company {
+        text-align: center;
+    }
+}
+
+/* Ukuran teks responsif untuk hak cipta */
+.copyright-text {
+    font-size: 1rem; /* Ukuran default untuk layar besar */
+}
+
+/* Penyesuaian untuk layar sedang */
+@media (max-width: 992px) {
+    .copyright-text {
+        font-size: 0.9rem; /* Ukuran teks sedikit lebih kecil pada layar sedang */
+    }
+}
+
+/* Penyesuaian untuk layar kecil */
+@media (max-width: 768px) {
+    .copyright-text {
+        font-size: 0.85rem; /* Ukuran teks lebih kecil lagi untuk layar kecil */
+    }
+}
+
+/* Penyesuaian untuk layar sangat kecil */
+@media (max-width: 576px) {
+    .copyright-text {
+        font-size: 0.8rem; /* Ukuran teks paling kecil untuk layar sangat kecil */
+    }
+}
+
+/* Penyesuaian untuk menggeser 7 logo ke kanan */
+.d-flex.flex-wrap.align-items-center.justify-content-start {
+    margin-left: 45px;
+}

@@ -1,0 +1,14 @@
+/* CARDS */
+.card, .card-header, .list-group-item, .card-footer {
+    /* border-color: #e4e9f0; */
+    border-radius: 12px ;
+}
+
+.card-header, .card-footer {
+    background: #ffffff;
+    border-radius: 12px 12px 0 0;
+}
+
+.card {
+    margin-bottom: 1.35rem;
+}
